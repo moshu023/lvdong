@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>律动 (LvDong) — 隐私政策 | Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      line-height: 1.75;
+      background: #f5f7f6;
+      color: #111b17;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0a100e; color: #eef5f2; }
+      .card { background: #131e1a !important; border-color: rgba(255,255,255,0.1) !important; }
+      a { color: #34d399 !important; }
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .meta { color: #5c7068; font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    h2 { font-size: 18px; margin-top: 0; margin-bottom: 10px; }
+    a { color: #0e8a5f; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>律动 — 隐私政策 (Privacy Policy)</h1>
+  <p class="meta">生效日期 / Effective Date: 2026-12-07</p>
+
+  <div class="card">
+    <h2>1. 核心承诺：100% 本机离线处理，零数据收集</h2>
+    <p>「律动 - 运动换时长」（以下简称“本应用”）采用纯本地无服务器架构。我们不需要注册登录账号，不接入任何第三方广告 SDK 或追踪分析 SDK，也不会收集、存储、上传或出售您的任何个人身份数据。</p>
+    <p><strong>Core Principle (English):</strong> LvDong operates 100% locally on your iOS device with zero backend servers, zero third-party analytics, and zero advertising SDKs. We do NOT collect, transmit, store, or share any personal data outside your device.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. 系统权限使用说明 / Device Permissions</h2>
+    <ul>
+      <li><strong>运动与健身 (CoreMotion Pedometer)：</strong>仅在设备本地读取每日步数，用于自动换算应用内虚拟“活力币”额度，步数数据不会离开您的手机。</li>
+      <li><strong>摄像头 (Camera & Apple Vision)：</strong>仅在您主动开启“居家赚活力币”（深蹲、俯卧撑、开合跳）时调用前置摄像头，利用 iOS 原生 Apple Vision 框架在内存中实时计算人体关键点动作次数。所有视频帧在识别后立即释放，绝不拍照、绝不录制落盘、绝不联网上传。</li>
+      <li><strong>屏幕使用时间 (FamilyControls / ManagedSettings / DeviceActivity)：</strong>仅通过苹果个人本机授权模式（Individual Authorization）在您的设备本地对您自行勾选的应用执行时长提醒与护盾限制。Apple 使用不透明应用令牌（Opaque Tokens），开发者也无法获知您具体安装了哪些应用。</li>
+      <li><strong>相册写入 (Photo Library Add-Only)：</strong>仅在您主动点击“保存到相册”导出分享画报或运动小票图片时写入该张图片，不读取您的历史相册。</li>
+      <li><strong>应用内购买 (StoreKit 2)：</strong>会员购买与恢复均由 Apple 官方 App Store 直接处理并完成加密票据校验，本应用不接触任何支付卡信息。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. 数据存储与删除 / Data Retention & Deletion</h2>
+    <p>所有本地偏好设置与活力账单仅保存在您设备的应用沙盒（App Group UserDefaults）中。卸载本应用即可彻底清除设备上的全部本地数据。</p>
+  </div>
+
+  <div class="card">
+    <h2>4. 联系我们 / Contact Us</h2>
+    <p>如对本隐私政策有任何疑问，请联系：<a href="mailto:moshu0234@gmail.com">moshu0234@gmail.com</a></p>
+    <p><a href="./index.html">← 返回技术支持 / Back to Support</a></p>
+  </div>
+</body>
+</html>
