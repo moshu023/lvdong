@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>律动 — 官方体验版下载</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "MiSans", "HarmonyOS Sans SC", sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ecfdf5 0%, #f5f7fa 55%, #eff6ff 100%);
+      color: #0f172a;
+      padding: 28px 18px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .webview-tip {
+      display: none;
+      width: 100%;
+      max-width: 440px;
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 14px;
+      padding: 11px 14px;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border: 1px solid #e3e8ef;
+      border-radius: 28px;
+      padding: 28px 22px 24px;
+      box-shadow: 0 14px 36px rgba(5, 150, 105, 0.08);
+      text-align: center;
+    }
+    .icon {
+      width: 82px;
+      height: 82px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.16);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .tag {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: #ecfdf5;
+      color: #059669;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .desc {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: #64748b;
+      line-height: 1.6;
+    }
+    .btn-android {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 52px;
+      margin-top: 22px;
+      border-radius: 16px;
+      background: #059669;
+      color: #ffffff;
+      font-size: 15.5px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 18px rgba(5, 150, 105, 0.24);
+    }
+    .btn-ios {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 48px;
+      margin-top: 11px;
+      border-radius: 16px;
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .notes {
+      margin-top: 20px;
+      text-align: left;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: #475569;
+      line-height: 1.65;
+    }
+    .notes strong {
+      color: #0f172a;
+    }
+    .notes p + p {
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div id="wvTip" class="webview-tip">
+    👉 当前在内置窗口中，请点击右上角「⋯」选择<strong>在系统浏览器中打开</strong>即可直接下载安装。
+  </div>
+
+  <div class="card">
+    <img class="icon" src="./icon.png" alt="律动" />
+    <h1>律动 · 运动换时长</h1>
+    <span class="tag">v2.6.0 (Build 29) · 纯本地零联网</span>
+    <p class="desc">用日常步数与居家深蹲、俯卧撑兑换娱乐屏幕时间。<br/>所有计步与骨骼点计算 100% 在手机离线运行。</p>
+
+    <a class="btn-android" href="./lvdong-v2.6.0-b29.apk" download="律动-v2.6.0-b29.apk">
+      下载 Android 原生安装包 (39 MB)
+    </a>
+
+    <a class="btn-ios" href="https://testflight.apple.com/join/C9aYWXUB">
+      iPhone 用户：加入官方 TestFlight
+    </a>
+
+    <div class="notes">
+      <p><strong>1. 零联网隐私保障：</strong>安卓安装包已彻底移除网络访问权限，系统安装页可直接核验「无需联网」，绝不上传任何个人数据。</p>
+      <p><strong>2. 国产手机安装提示：</strong>因内测版暂未上架各厂商应用商店，小米 / 华为 / OPPO / vivo 安装时若提示「未收录应用」，选择「了解风险 / 继续安装」即可（鸿蒙系统如开启了纯净模式增强防护，可在系统设置暂时关闭后安装）。</p>
+      <p><strong>3. 开启娱乐门禁：</strong>安装后进入底部「门禁」页，按 2 步向导开启开关即可生效。</p>
+    </div>
+  </div>
+
+  <script>
+    const ua = navigator.userAgent.toLowerCase();
+    if (ua.includes("micromessenger") || ua.includes("xhs") || ua.includes("qq/")) {
+      document.getElementById("wvTip").style.display = "block";
+    }
+  </script>
+</body>
+</html>
